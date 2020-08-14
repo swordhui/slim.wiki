@@ -1,0 +1,8 @@
+improve SLiM to support multi-backends, such as X11 and DRM. DRM backend is suitable for Wayland/Weston.
+
+Steps  to support Multi-Backends:
+
+1. add USE_X11, split X11 sources codes to PanelX11.
+2. add USE_DRM, create new panel : PanelDRM.
+
+3. user can select which backend to draw login panel: X11 or DRM.
